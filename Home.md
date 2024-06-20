@@ -128,19 +128,19 @@ O projeto CAMAAR envolve o desenvolvimento de uma aplicação web voltada para a
 ## Responsáveis pelas Funcionalidades
 - **Funcionalidade 1: Atualizar base de dados com os dados do SIGAA** - Luis Antonio Benjamim Flexa
 - **Funnalidade 2: Cadastrar usuários do sistema** - Gustavo Vieira de Araújo
-- **Funcionalidade 3: Criar formulário de avaliação** - Gabriel Roberto de Queiroz
+- **Funcionalidade 3: Criar formulário de avaliação** - Carlos Eduardo de Sousa Arnaud
 - **Funcionalidade 4: Criar template de formulário** - Gustavo Vieira de Araújo
 - **Funcionalidade 5: Edição e deleção de templates** - Gabriel Roberto de Queiroz
 - **Funcionalidade 6: Gerar relatório do administrador** - Gustavo Vieira de Araújo
-- **Funcionalidade 7: Importar dados do SIGAA** - Luis Antonio Benjamim Flexa
-- **Funcionalidade 8: Sistema de redefinição de Senha** - Marcos Paulo de Oliveira
+- **Funcionalidade 7: Importar dados do SIGAA** - Gabriel Roberto de Queiroz
+- **Funcionalidade 8: Sistema de redefinição de Senha** - Luis Antonio Benjamim Flexa
 - **Funcionalidade 9: Responder formulário** - Gabriel Roberto de Queiroz
-- **Funcionalidade 10: Sistema de definição de Senha** - Thiago Fernandes Carvalho de Souza
-- **Funcionalidade 11: Sistema de gerenciamento por departamento** - Marcos Paulo de Oliveira
+- **Funcionalidade 10: Sistema de definição de Senha** - Luis Antonio Benjamim Flexa
+- **Funcionalidade 11: Sistema de gerenciamento por departamento** - Carlos Eduardo de Sousa Arnaud
 - **Funcionalidade 12: Sistema de Login** - Luis Antonio Benjamim Flexa
-- **Funcionalidade 13: Visualização de formulários para responder** - Gabriel Roberto de Queiroz
+- **Funcionalidade 13: Visualização de formulários para responder** - Carlos Eduardo de Sousa Arnaud
 - **Funcionalidade 14: Visualização de resultados dos formulários** - Thiago Fernandes Carvalho de Souza
-- **Funcionalidade 15: Visualização dos templates criados** - Thiago Fernandes Carvalho de Souzacio
+- **Funcionalidade 15: Visualização dos templates criados** - Thiago Fernandes Carvalho de Souza
 
 ## Política de Branching
 - **Política de branching por funcionalidade**: 
